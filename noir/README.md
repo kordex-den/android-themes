@@ -5,7 +5,7 @@
 **[Завантажити APK 2.4](https://github.com/kordex-den/android-themes/raw/main/noir/NOIR-2.4.apk)** · **[Сторінка з картинками](https://kordex-den.github.io/android-themes/noir/)** · [English](#english)
 
 - 16 віджетів і папка для програм, від 1×1 до всього екрана
-- 336 білих іконок без фону
+- 336 білих іконок без фону. Бракує іконки вашої програми? У NOIR прокрутіть до розділу «Іконки», натисніть «Чого бракує», потім «Надіслати список», і напишіть автору. Додамо її в одну з наступних версій.
 - 8 кольорів рамок, українська й англійська мови
 
 NOIR користуються на Galaxy Z Flip 7. На інших Galaxy він має працювати, але там його ще не перевіряли.
@@ -78,7 +78,7 @@ Black widgets, white icons and wallpapers. **For Samsung Galaxy only**, Android 
 **[Download APK 2.4](https://github.com/kordex-den/android-themes/raw/main/noir/NOIR-2.4.apk)** · **[Page with pictures](https://kordex-den.github.io/android-themes/noir/)**
 
 - 16 widgets and an app folder, from 1×1 to full screen
-- 336 white icons with no background
+- 336 white icons with no background. Is an icon for your app missing? In NOIR scroll to “Icons”, tap “What is missing”, then “Share the list”, and write to the author. We will add it in one of the next versions.
 - 8 frame colors, Ukrainian and English
 
 NOIR is used daily on a Galaxy Z Flip 7. It should work on other Galaxy phones, but it has not been tested there yet.
