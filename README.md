@@ -26,10 +26,26 @@ NOIR користуються на Galaxy Z Flip 7. На інших Galaxy ві�
    - Затисніть доданий віджет і тягніть за край, щоб змінити розмір.
    - На Z Flip 7 є ще віджет для зовнішнього екрана: **Налаштування → Зовнішній екран → Віджети → NOIR**.
 4. **Поставте білі іконки**
-   - Установіть **Good Lock** з Galaxy Store, а в ньому модуль **Theme Park**.
-   - У Theme Park відкрийте **Іконка → Створити нову → Набір іконок**.
-   - Виберіть **NOIR**, збережіть і застосуйте.
+   - Samsung ставить сторонні іконки лише через **Good Lock**. Це безкоштовна програма Samsung з Galaxy Store.
+   - Далі сім кроків на картинках. Назви кнопок англійською, як у самому Theme Park.
    - Програми, яких немає в наборі, залишаться зі звичайними іконками.
+
+   **1.** У Good Lock установіть і відкрийте **Theme Park**.<br><img src="noir/media/icons-1.webp" width="280" alt="Good Lock, Theme Park">
+
+   **2.** Унизу виберіть **Icon**, потім натисніть **Create new**.<br><img src="noir/media/icons-2.webp" width="280" alt="Icon, Create new">
+
+   **3.** Знову **Icon**, тепер праворуч унизу, потім **Iconpack**.<br><img src="noir/media/icons-3.webp" width="280" alt="Icon, Iconpack">
+
+   **4.** Прогорніть донизу до **Third party icon packs** і виберіть **NOIR**.<br><img src="noir/media/icons-4.webp" width="280" alt="Third party icon packs, NOIR">
+
+   **5.** Натисніть стрілку вгорі праворуч, щоб зберегти.<br><img src="noir/media/icons-5.webp" width="280" alt="Save">
+
+   **6.** Уведіть назву латиницею без пробілів, наприклад **noir**, і натисніть **OK**.<br><img src="noir/media/icons-6.webp" width="280" alt="Name, OK">
+
+   **7.** Торкніться свого набору в списку й натисніть **Apply**.<br><img src="noir/media/icons-7.webp" width="280" alt="Apply">
+
+   Повернути звичайні іконки: у Theme Park відкрийте **Icon**, торкніться набору з галочкою й натисніть **Release** або **Unapply**.
+
 5. **Поставте шпалери**
    - Відкрийте в NOIR **Шпалери** й виберіть чорні або сірі з рамкою.
    - Рамка не збіглася з нижньою панеллю? Зробіть скриншот головного екрана, відкрийте **Шпалери → Підігнати рамку**, виберіть цей скриншот і сумістіть рамку з панеллю.
@@ -83,10 +99,26 @@ NOIR is used daily on a Galaxy Z Flip 7. It should work on other Galaxy phones, 
    - Touch and hold the widget, then drag its edge to resize it.
    - Z Flip 7 also has a cover screen widget: **Settings → Cover screen → Widgets → NOIR**.
 4. **Apply the white icons**
-   - Install **Good Lock** from Galaxy Store, then its **Theme Park** module.
-   - In Theme Park open **Icon → Create new → Iconpack**.
-   - Choose **NOIR**, save and apply.
+   - Samsung only applies third party icons through **Good Lock**, a free Samsung app from Galaxy Store.
+   - Then follow the seven steps in the pictures.
    - Apps that are not in the pack keep their usual icons.
+
+   **1.** In Good Lock install and open **Theme Park**.<br><img src="noir/media/icons-1.webp" width="280" alt="Good Lock, Theme Park">
+
+   **2.** Choose **Icon** at the bottom, then tap **Create new**.<br><img src="noir/media/icons-2.webp" width="280" alt="Icon, Create new">
+
+   **3.** Choose **Icon** again, now in the lower right, then **Iconpack**.<br><img src="noir/media/icons-3.webp" width="280" alt="Icon, Iconpack">
+
+   **4.** Scroll down to **Third party icon packs** and choose **NOIR**.<br><img src="noir/media/icons-4.webp" width="280" alt="Third party icon packs, NOIR">
+
+   **5.** Tap the arrow in the upper right to save.<br><img src="noir/media/icons-5.webp" width="280" alt="Save">
+
+   **6.** Type a name in Latin letters with no spaces, such as **noir**, and tap **OK**.<br><img src="noir/media/icons-6.webp" width="280" alt="Name, OK">
+
+   **7.** Tap your pack in the list and tap **Apply**.<br><img src="noir/media/icons-7.webp" width="280" alt="Apply">
+
+   To bring back the usual icons, open **Icon** in Theme Park, tap the pack with the check mark, then tap **Release** or **Unapply**.
+
 5. **Set the wallpaper**
    - Open **Wallpaper** in NOIR and choose black or grey with a frame.
    - Does the frame miss the dock? Take a screenshot of the home screen, open **Wallpaper → Fit the frame**, choose that screenshot and line the frame up with the dock.
