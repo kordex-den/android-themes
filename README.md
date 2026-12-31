@@ -13,7 +13,7 @@ NOIR користуються на Galaxy Z Flip 7. На інших Galaxy ві�
 ## Як установити
 
 1. **Установіть NOIR**
-   - Натисніть **Завантажити APK** на початку цієї сторінки.
+   - Натисніть Завантажити APK.
    - Відкрийте завантажений файл. Якщо телефон запитає, дозвольте браузеру встановлювати застосунки.
    - Натисніть **Установити**.
    - Samsung може заблокувати встановлення не з магазину. Тоді відкрийте **Налаштування → Безпека й конфіденційність → Автоблокування (Auto Blocker)**, вимкніть його, установіть NOIR і **одразу ввімкніть знову**.
@@ -44,10 +44,10 @@ NOIR користуються на Galaxy Z Flip 7. На інших Galaxy ві�
 | Модель | Розмір | Архів | Картинки |
 |---|---|---|---|
 | Z Flip 7. Рамку знято з робочого телефона. | 1080×2520 | [завантажити](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_flip7.zip) | [відкрити](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/flip7) |
-| S22, S22+, S23, S23+, уся серія S24, S25 і S26, S21 FE, S23 FE та новіші FE, A34, A35, A36, A54, A55, A56, A57. | 1440×3120 | [завантажити](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_s.zip) | [відкрити](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/s) |
+| S24 Ultra, S25 Ultra, S26 Ultra, а також S24+, S25+, S25 Edge і S26+. | 1440×3120 | [завантажити](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_s.zip) | [відкрити](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/s) |
+| S22, S22+, S23, S23+, S24, S25, S26, S21 FE, S23 FE та новіші FE, A34, A35, A36, A54, A55, A56, A57. | 1440×3120 | [завантажити](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_s.zip) | [відкрити](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/s) |
 | Z Flip 3, 4, 5, 6 і Z Flip 7 FE. | 1080×2640 | [завантажити](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_flip6.zip) | [відкрити](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/flip6) |
-| Зовнішній екран Z Fold 7 і Z Fold 8 Ultra. Спробуйте також для Z Flip 8 і для Z Flip 7, якщо в його пакеті рамка стоїть зависоко. | 1080×2520 | [завантажити](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_fold-cover.zip) | [відкрити](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/fold-cover) |
-| Великий екран Z Fold 7 і Z Fold 8 Ultra, телефон тримати вертикально. | 2256×2504 | [завантажити](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_fold-inner.zip) | [відкрити](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/fold-inner) |
+| Z Fold 7 і Z Fold 8 Ultra, екран складеного телефона. Спробуйте також для Z Flip 8 і для Z Flip 7, якщо в його пакеті рамка стоїть зависоко. | 1080×2520 | [завантажити](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_fold-cover.zip) | [відкрити](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/fold-cover) |
 | S22 Ultra і S23 Ultra. Положення рамки розраховано, не виміряно. | 1440×3088 | [завантажити](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_ultra22.zip) | [відкрити](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/ultra22) |
 | Усі S20, S21, S21+, S21 Ultra, A52, A53. Положення рамки розраховано, не виміряно. | 1080×2400 | [завантажити](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_old20x9.zip) | [відкрити](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/old20x9) |
 
@@ -70,7 +70,7 @@ NOIR is used daily on a Galaxy Z Flip 7. It should work on other Galaxy phones, 
 ## How to install
 
 1. **Install NOIR**
-   - Tap **Download APK** at the top of this page.
+   - Tap Download APK.
    - Open the downloaded file. If the phone asks, allow the browser to install apps.
    - Tap **Install**.
    - Samsung may block installs from outside its stores. If so, open **Settings → Security and privacy → Auto Blocker**, turn it off, install NOIR and **turn it back on right away**.
@@ -101,10 +101,10 @@ The frame goes around the dock, so every screen needs its own picture. The Z Fli
 | Model | Size | Zip | Pictures |
 |---|---|---|---|
 | Z Flip 7. The frame was measured on a phone in daily use. | 1080×2520 | [download](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_flip7.zip) | [open](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/flip7) |
-| S22, S22+, S23, S23+, all S24, S25 and S26 models, S21 FE, S23 FE and newer FE, A34, A35, A36, A54, A55, A56, A57. | 1440×3120 | [download](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_s.zip) | [open](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/s) |
+| S24 Ultra, S25 Ultra, S26 Ultra, plus S24+, S25+, S25 Edge and S26+. | 1440×3120 | [download](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_s.zip) | [open](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/s) |
+| S22, S22+, S23, S23+, S24, S25, S26, S21 FE, S23 FE and newer FE, A34, A35, A36, A54, A55, A56, A57. | 1440×3120 | [download](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_s.zip) | [open](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/s) |
 | Z Flip 3, 4, 5, 6 and Z Flip 7 FE. | 1080×2640 | [download](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_flip6.zip) | [open](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/flip6) |
-| Cover screen of Z Fold 7 and Z Fold 8 Ultra. Also try it on Z Flip 8, or on Z Flip 7 if its own frame sits too high. | 1080×2520 | [download](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_fold-cover.zip) | [open](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/fold-cover) |
-| Main screen of Z Fold 7 and Z Fold 8 Ultra, held upright. | 2256×2504 | [download](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_fold-inner.zip) | [open](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/fold-inner) |
+| Z Fold 7 and Z Fold 8 Ultra, the screen you use when the phone is folded. Also try it on Z Flip 8, or on Z Flip 7 if its own frame sits too high. | 1080×2520 | [download](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_fold-cover.zip) | [open](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/fold-cover) |
 | S22 Ultra and S23 Ultra. The frame position is calculated, not measured. | 1440×3088 | [download](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_ultra22.zip) | [open](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/ultra22) |
 | All S20 models, S21, S21+, S21 Ultra, A52, A53. The frame position is calculated, not measured. | 1080×2400 | [download](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_old20x9.zip) | [open](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/old20x9) |
 
