@@ -2,7 +2,7 @@
 
 Чорні віджети, білі іконки та шпалери. **Лише для Samsung Galaxy** з Android 12 і новішим.
 
-**[Завантажити APK 2.3](https://github.com/kordex-den/android-themes/raw/main/noir/NOIR-2.3.apk)** · **[Сторінка з картинками](https://kordex-den.github.io/android-themes/noir/)** · [English](#english)
+**[Завантажити APK 2.4](https://github.com/kordex-den/android-themes/raw/main/noir/NOIR-2.4.apk)** · **[Сторінка з картинками](https://kordex-den.github.io/android-themes/noir/)** · [English](#english)
 
 - 16 віджетів і папка для програм, від 1×1 до всього екрана
 - 336 білих іконок без фону
@@ -31,9 +31,9 @@ NOIR користуються на Galaxy Z Flip 7. На інших Galaxy ві�
    - Виберіть **NOIR**, збережіть і застосуйте.
    - Програми, яких немає в наборі, залишаться зі звичайними іконками.
 5. **Поставте шпалери**
-   - На Z Flip 7: відкрийте в NOIR розділ **Шпалери** й натисніть кнопку.
-   - На інших моделях: завантажте картинку для свого екрана й відкрийте її в Галереї.
-   - Натисніть **⋮ → Установити як шпалери → Головний екран**. Не збільшуйте й не зсувайте картинку, інакше рамка не збіжиться.
+   - Відкрийте в NOIR **Шпалери** й виберіть чорні або сірі з рамкою.
+   - Рамка не збіглася з нижньою панеллю? Зробіть скриншот головного екрана, відкрийте **Шпалери → Підігнати рамку**, виберіть цей скриншот і сумістіть рамку з панеллю.
+   - Або завантажте готову картинку для свого екрана. У Галереї натисніть **⋮ → Установити як шпалери → Головний екран**, не збільшуючи й не зсуваючи її.
 
 Назви пунктів меню можуть трохи відрізнятися залежно від версії One UI.
 
@@ -51,7 +51,7 @@ NOIR користуються на Galaxy Z Flip 7. На інших Galaxy ві�
 | S22 Ultra і S23 Ultra. Положення рамки розраховано, не виміряно. | 1440×3088 | [завантажити](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_ultra22.zip) | [відкрити](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/ultra22) |
 | Усі S20, S21, S21+, S21 Ultra, A52, A53. Положення рамки розраховано, не виміряно. | 1080×2400 | [завантажити](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_old20x9.zip) | [відкрити](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/old20x9) |
 
-Рамку розраховано на стандартну панель і керування жестами. З кнопками навігації або зміненою сіткою вона може не збігтися.
+Картинки розраховано на стандартну панель і керування жестами. Якщо рамка не збіглася, підженіть її в самому NOIR: «Шпалери» → «Підігнати рамку».
 
 ---
 
@@ -59,7 +59,7 @@ NOIR користуються на Galaxy Z Flip 7. На інших Galaxy ві�
 
 Black widgets, white icons and wallpapers. **For Samsung Galaxy only**, Android 12 or later.
 
-**[Download APK 2.3](https://github.com/kordex-den/android-themes/raw/main/noir/NOIR-2.3.apk)** · **[Page with pictures](https://kordex-den.github.io/android-themes/noir/)**
+**[Download APK 2.4](https://github.com/kordex-den/android-themes/raw/main/noir/NOIR-2.4.apk)** · **[Page with pictures](https://kordex-den.github.io/android-themes/noir/)**
 
 - 16 widgets and an app folder, from 1×1 to full screen
 - 336 white icons with no background
@@ -88,9 +88,9 @@ NOIR is used daily on a Galaxy Z Flip 7. It should work on other Galaxy phones, 
    - Choose **NOIR**, save and apply.
    - Apps that are not in the pack keep their usual icons.
 5. **Set the wallpaper**
-   - On Z Flip 7: open **Wallpaper** in NOIR and tap the button.
-   - On other models: download the picture for your screen and open it in Gallery.
-   - Tap **⋮ → Set as wallpaper → Home screen**. Do not zoom or move the picture, or the frame will not line up.
+   - Open **Wallpaper** in NOIR and choose black or grey with a frame.
+   - Does the frame miss the dock? Take a screenshot of the home screen, open **Wallpaper → Fit the frame**, choose that screenshot and line the frame up with the dock.
+   - Or download a ready picture for your screen. In Gallery tap **⋮ → Set as wallpaper → Home screen** without zooming or moving it.
 
 Menu names may differ slightly between One UI versions.
 
@@ -108,6 +108,6 @@ The frame goes around the dock, so every screen needs its own picture. The Z Fli
 | S22 Ultra and S23 Ultra. The frame position is calculated, not measured. | 1440×3088 | [download](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_ultra22.zip) | [open](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/ultra22) |
 | All S20 models, S21, S21+, S21 Ultra, A52, A53. The frame position is calculated, not measured. | 1080×2400 | [download](https://github.com/kordex-den/android-themes/raw/main/noir/wallpapers/NOIR_wallpapers_old20x9.zip) | [open](https://github.com/kordex-den/android-themes/tree/main/noir/wallpapers/old20x9) |
 
-The frame is made for the standard dock and swipe gestures. With navigation buttons or a changed grid it may not line up.
+The pictures are made for the standard dock and swipe gestures. If the frame does not line up, adjust it inside NOIR: “Wallpaper” → “Fit the frame”.
 
 <img src="media/phone-en.webp" width="300" alt="NOIR home screen">
