@@ -1,5 +1,7 @@
 # NOIR
 
+**NOIR тепер у [Vymir](https://kordex-den.github.io/android-themes/vymir/): дві теми в одній програмі. / NOIR is now part of Vymir.**
+
 Чорні віджети, білі іконки та шпалери. **Лише для Samsung Galaxy** з Android 12 і новішим.
 
 **[Завантажити APK 2.4](https://github.com/kordex-den/android-themes/raw/main/noir/NOIR-2.4.apk)** · **[Сторінка з картинками](https://kordex-den.github.io/android-themes/noir/)** · [English](#english)
