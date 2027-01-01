@@ -1,35 +1,41 @@
-# Vymir
+# VYMIR
 
-Дві теми для Samsung Galaxy: чорний NOIR і неон п’ятдесятих MOONLIGHT. Віджети, папки, іконки та шпалери. **Лише для Samsung Galaxy** з Android 12 і новішим.
+Теми для Samsung Galaxy. Віджети, іконки, шпалери й клавіатура в одному застосунку. Перші дві теми: чорний NOIR і неоновий MOONLIGHT. **Лише для Samsung Galaxy** з Android 12 і новішим.
 
-**[Завантажити Vymir 3.5](https://github.com/kordex-den/android-themes/raw/main/vymir/Vymir.apk)** · **[Іконки MOONLIGHT 1.2](https://github.com/kordex-den/android-themes/raw/main/vymir/MOONLIGHT-icons.apk)** · **[Сторінка з картинками](https://kordex-den.github.io/android-themes/vymir/)** · [English](#english)
+**[Завантажити VYMIR 4.8](https://github.com/kordex-den/android-themes/raw/main/vymir/Vymir.apk)** · **[Сторінка з картинками](https://kordex-den.github.io/android-themes/vymir/)** · [English](#english)
 
 <img src="media/phone-n-uk.webp" width="260" alt="NOIR"> <img src="media/phone-m-uk.webp" width="260" alt="MOONLIGHT">
 
-- Теми перемикаються одним дотиком, віджети й папки лишаються на місцях
+- Тема змінюється одним дотиком, віджети й папки лишаються на місцях. Нові теми приходитимуть з оновленнями
 - 16 віджетів і папка для програм, від 1×1 до всього екрана
-- 337 іконок у кожній темі. Бракує іконки вашої програми? У Vymir прокрутіть до розділу «Іконки», натисніть «Чого бракує», потім «Надіслати список», і напишіть автору
+- 339 іконок у кожній темі. Бракує іконки вашої програми? У VYMIR прокрутіть до розділу «Іконки», натисніть «Чого бракує», потім «Надіслати список», і напишіть автору
+- Клавіатура Drukivka в стилі теми: українська, російська, англійська, смайли, буфер, курсор на пробілі
 - 14 неонових шпалер, чорні й сірі шпалери з рамкою восьми кольорів
 
 ## Як установити
 
-1. **Установіть Vymir**
-   - Натисніть Завантажити Vymir і відкрийте файл. Якщо телефон запитає, дозвольте браузеру встановлювати застосунки.
+1. **Установіть VYMIR**
+   - Натисніть Завантажити VYMIR і відкрийте файл. Якщо телефон запитає, дозвольте браузеру встановлювати застосунки.
    - Уже маєте NOIR? Ставте поверх, нічого не видаляючи. Віджети й папки залишаться на місцях.
-   - Samsung може заблокувати встановлення не з магазину. Тоді відкрийте **Налаштування → Безпека й конфіденційність → Автоблокування (Auto Blocker)**, вимкніть його, установіть Vymir і **одразу ввімкніть знову**.
+   - Samsung може заблокувати встановлення не з магазину. Тоді відкрийте **Налаштування → Безпека й конфіденційність → Автоблокування (Auto Blocker)**, вимкніть його, установіть VYMIR і **одразу ввімкніть знову**.
 2. **Виберіть тему**
-   - Відкрийте Vymir і торкніться картки **NOIR** або **MOONLIGHT**.
+   - Відкрийте VYMIR і торкніться картки **NOIR** або **MOONLIGHT**.
    - Погодьтеся на шпалери цієї теми або виберіть інші. Рамка внизу сама стане під панель, а якщо ні, натисніть **Підігнати рамку**.
    - Укажіть своє місто для погоди, сонця й повітря.
 3. **Додайте віджети й папки**
    - Затисніть порожнє місце на головному екрані й відкрийте **Віджети → VYMIR**.
    - Затисніть доданий віджет і тягніть за край, щоб змінити розмір.
-   - Складіть програми в папки Vymir. Іконки в них змінюються разом із темою, без Good Lock.
+   - Складіть програми в папки VYMIR. Іконки в них змінюються разом із темою, без Good Lock.
 4. **Поставте іконки**
    - Іконки поза папками й у нижній панелі змінює лише **Good Lock**, безкоштовна програма Samsung з Galaxy Store.
-   - Білі іконки вже є у Vymir. Для неонових установіть ще іконки MOONLIGHT.
-   - У Vymir натисніть **Змінити іконки** й пройдіть сім кроків на картинках.
-   - Так треба зробити один раз для кожної теми. Далі лише вибираєте збережений набір і натискаєте **Apply**.
+   - У VYMIR натисніть **Змінити іконки**. Для MOONLIGHT застосунок запропонує завантажити ще один невеликий файл з іконками, погодьтеся.
+   - Далі пройдіть сім кроків на картинках.
+   - Так треба зробити один раз для кожної теми. Далі лише вибираєте збережений набір і натискаєте **Apply**. Після оновлення іконок набір треба створити заново, старий сам не оновиться.
+5. **Увімкніть Drukivka, якщо хочете**
+   - У VYMIR відкрийте **Клавіатура Drukivka** і натисніть **Увімкнути**.
+   - Увімкніть **Drukivka** у списку, поверніться й натисніть **Вибрати клавіатуру**.
+   - Повернути свою клавіатуру можна будь-коли: потримайте шестерню над клавішами.
+   - Телефон покаже вікно «Увага» про те, що клавіатура бачить набраний текст. Воно з’являється для кожної сторонньої клавіатури. Drukivka набраного не зберігає й не надсилає.
 
 [Сім кроків для Theme Park на картинках](https://kordex-den.github.io/android-themes/vymir/#install)
 
@@ -37,34 +43,40 @@
 
 ## English
 
-Two themes for Samsung Galaxy: black NOIR and 1950s neon MOONLIGHT. Widgets, folders, icons and wallpapers. **For Samsung Galaxy only**, Android 12 or later.
+Themes for Samsung Galaxy. Widgets, icons, wallpapers and a keyboard in one app. The first two themes are black NOIR and neon MOONLIGHT. **For Samsung Galaxy only**, Android 12 or later.
 
-**[Download Vymir 3.5](https://github.com/kordex-den/android-themes/raw/main/vymir/Vymir.apk)** · **[MOONLIGHT icons 1.2](https://github.com/kordex-den/android-themes/raw/main/vymir/MOONLIGHT-icons.apk)** · **[Page with pictures](https://kordex-den.github.io/android-themes/vymir/)**
+**[Download VYMIR 4.8](https://github.com/kordex-den/android-themes/raw/main/vymir/Vymir.apk)** · **[Page with pictures](https://kordex-den.github.io/android-themes/vymir/)**
 
-- One tap switches themes, your widgets and folders stay in place
+- One tap changes the theme, your widgets and folders stay in place. New themes will come with updates
 - 16 widgets and an app folder, from 1×1 to full screen
-- 337 icons in each theme. Is an icon for your app missing? In Vymir scroll to “Icons”, tap “What is missing”, then “Share the list”, and write to the author
+- 339 icons in each theme. Is an icon for your app missing? In VYMIR scroll to “Icons”, tap “What is missing”, then “Share the list”, and write to the author
+- Drukivka keyboard in the theme style: Ukrainian, Russian, English, emoji, clipboard, cursor on the space bar
 - 14 neon wallpapers, plus black and grey ones with a frame in eight colors
 
 ### How to install
 
-1. **Install Vymir**
-   - Tap Download Vymir and open the file. If the phone asks, allow the browser to install apps.
+1. **Install VYMIR**
+   - Tap Download VYMIR and open the file. If the phone asks, allow the browser to install apps.
    - Already have NOIR? Install over it, do not remove anything. Your widgets and folders stay in place.
-   - Samsung may block installs from outside its stores. If so, open **Settings → Security and privacy → Auto Blocker**, turn it off, install Vymir and **turn it back on right away**.
+   - Samsung may block installs from outside its stores. If so, open **Settings → Security and privacy → Auto Blocker**, turn it off, install VYMIR and **turn it back on right away**.
 2. **Pick a theme**
-   - Open Vymir and tap the **NOIR** or **MOONLIGHT** card.
+   - Open VYMIR and tap the **NOIR** or **MOONLIGHT** card.
    - Accept the wallpaper of this theme or choose another. The frame at the bottom fits the dock, and if it does not, tap **Fit the frame**.
    - Set your city for weather, sun and air.
 3. **Add widgets and folders**
    - Touch and hold an empty spot on the home screen and open **Widgets → VYMIR**.
    - Touch and hold a widget, then drag its edge to resize it.
-   - Put your apps into Vymir folders. Icons inside change together with the theme, no Good Lock needed.
+   - Put your apps into VYMIR folders. Icons inside change together with the theme, no Good Lock needed.
 4. **Apply the icons**
    - Icons outside folders and in the dock can only be changed by **Good Lock**, a free Samsung app from Galaxy Store.
-   - White icons are already in Vymir. For neon ones also install the MOONLIGHT icons.
-   - In Vymir tap **Change icons** and follow the seven steps in the pictures.
-   - Do this once for each theme. After that just pick the saved set and tap **Apply**.
+   - In VYMIR tap **Change icons**. For MOONLIGHT the app will offer one more small file with the icons, accept it.
+   - Then follow the seven steps in the pictures.
+   - Do this once for each theme. After that just pick the saved set and tap **Apply**. When the icons are updated, create the set again, the old one does not update itself.
+5. **Turn on Drukivka if you like**
+   - In VYMIR open **Drukivka keyboard** and tap **Turn on**.
+   - Turn on **Drukivka** in the list, go back and tap **Choose the keyboard**.
+   - You can go back to your keyboard any time: hold the gear above the keys.
+   - The phone will show an “Attention” window saying the keyboard can see what you type. It appears for every third party keyboard. Drukivka does not store or send what you type.
 
 [Seven Theme Park steps in pictures](https://kordex-den.github.io/android-themes/vymir/#install)
 

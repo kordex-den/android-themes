@@ -1,6 +1,6 @@
 # NOIR
 
-**NOIR тепер у [Vymir](https://kordex-den.github.io/android-themes/vymir/): дві теми в одній програмі. / NOIR is now part of Vymir.**
+**NOIR тепер усередині [VYMIR](https://kordex-den.github.io/android-themes/vymir/), разом з іншими темами. / NOIR now lives inside VYMIR.**
 
 Чорні віджети, білі іконки та шпалери. **Лише для Samsung Galaxy** з Android 12 і новішим.
 
