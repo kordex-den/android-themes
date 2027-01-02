@@ -2,7 +2,7 @@
 
 Теми для Samsung Galaxy. Віджети, іконки, шпалери й клавіатура в одному застосунку. Перші дві теми: чорний NOIR і неоновий MOONLIGHT. **Лише для Samsung Galaxy** з Android 12 і новішим.
 
-**[Завантажити VYMIR 4.8](https://github.com/kordex-den/android-themes/raw/main/vymir/Vymir.apk)** · **[Сторінка з картинками](https://kordex-den.github.io/android-themes/vymir/)** · [English](#english)
+**[Завантажити VYMIR 4.9](https://github.com/kordex-den/android-themes/raw/main/vymir/Vymir.apk)** · **[Сторінка з картинками](https://kordex-den.github.io/android-themes/vymir/)** · [English](#english)
 
 <img src="vymir/media/phone-n-uk.webp" width="260" alt="NOIR"> <img src="vymir/media/phone-m-uk.webp" width="260" alt="MOONLIGHT">
 
@@ -45,7 +45,7 @@
 
 Themes for Samsung Galaxy. Widgets, icons, wallpapers and a keyboard in one app. The first two themes are black NOIR and neon MOONLIGHT. **For Samsung Galaxy only**, Android 12 or later.
 
-**[Download VYMIR 4.8](https://github.com/kordex-den/android-themes/raw/main/vymir/Vymir.apk)** · **[Page with pictures](https://kordex-den.github.io/android-themes/vymir/)**
+**[Download VYMIR 4.9](https://github.com/kordex-den/android-themes/raw/main/vymir/Vymir.apk)** · **[Page with pictures](https://kordex-den.github.io/android-themes/vymir/)**
 
 - One tap changes the theme, your widgets and folders stay in place. New themes will come with updates
 - 16 widgets and an app folder, from 1×1 to full screen
