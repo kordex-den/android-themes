@@ -2,15 +2,16 @@
 
 Теми для Samsung Galaxy. Віджети, іконки, шпалери й клавіатура в одному застосунку. Перші дві теми: чорний NOIR і неоновий MOONLIGHT. **Лише для Samsung Galaxy** з Android 12 і новішим.
 
-**[Завантажити VYMIR 4.9](https://github.com/kordex-den/android-themes/raw/main/vymir/Vymir.apk)** · **[Сторінка з картинками](https://kordex-den.github.io/android-themes/vymir/)** · [English](#english)
+**[Завантажити VYMIR 5.0](https://github.com/kordex-den/android-themes/raw/main/vymir/Vymir.apk)** · **[Сторінка з картинками](https://kordex-den.github.io/android-themes/vymir/)** · [English](#english)
 
 <img src="vymir/media/phone-n-uk.webp" width="260" alt="NOIR"> <img src="vymir/media/phone-m-uk.webp" width="260" alt="MOONLIGHT">
 
 - Тема змінюється одним дотиком, віджети й папки лишаються на місцях. Нові теми приходитимуть з оновленнями
 - 16 віджетів і папка для програм, від 1×1 до всього екрана
-- 339 іконок у кожній темі. Бракує іконки вашої програми? У VYMIR прокрутіть до розділу «Іконки», натисніть «Чого бракує», потім «Надіслати список», і напишіть автору
+- 375 іконок у кожній темі. Бракує іконки вашої програми? У VYMIR прокрутіть до розділу «Іконки», натисніть «Чого бракує», потім «Надіслати список», і напишіть автору
 - Клавіатура Drukivka в стилі теми: українська, російська, англійська, смайли, буфер, курсор на пробілі
 - 14 неонових шпалер, чорні й сірі шпалери з рамкою восьми кольорів
+- По 14 картинок для екрана блокування в кожній темі
 
 ## Як установити
 
@@ -20,7 +21,7 @@
    - Samsung може заблокувати встановлення не з магазину. Тоді відкрийте **Налаштування → Безпека й конфіденційність → Автоблокування (Auto Blocker)**, вимкніть його, установіть VYMIR і **одразу ввімкніть знову**.
 2. **Виберіть тему**
    - Відкрийте VYMIR і торкніться картки **NOIR** або **MOONLIGHT**.
-   - Погодьтеся на шпалери цієї теми або виберіть інші. Рамка внизу сама стане під панель, а якщо ні, натисніть **Підігнати рамку**.
+   - Погодьтеся на шпалери цієї теми або виберіть інші. Рамка внизу сама стане під панель, а якщо ні, натисніть **Підігнати рамку**. Картинку для блокування вибирайте в пункті **Екран блокування**.
    - Укажіть своє місто для погоди, сонця й повітря.
 3. **Додайте віджети й папки**
    - Затисніть порожнє місце на головному екрані й відкрийте **Віджети → VYMIR**.
@@ -45,13 +46,14 @@
 
 Themes for Samsung Galaxy. Widgets, icons, wallpapers and a keyboard in one app. The first two themes are black NOIR and neon MOONLIGHT. **For Samsung Galaxy only**, Android 12 or later.
 
-**[Download VYMIR 4.9](https://github.com/kordex-den/android-themes/raw/main/vymir/Vymir.apk)** · **[Page with pictures](https://kordex-den.github.io/android-themes/vymir/)**
+**[Download VYMIR 5.0](https://github.com/kordex-den/android-themes/raw/main/vymir/Vymir.apk)** · **[Page with pictures](https://kordex-den.github.io/android-themes/vymir/)**
 
 - One tap changes the theme, your widgets and folders stay in place. New themes will come with updates
 - 16 widgets and an app folder, from 1×1 to full screen
-- 339 icons in each theme. Is an icon for your app missing? In VYMIR scroll to “Icons”, tap “What is missing”, then “Share the list”, and write to the author
+- 375 icons in each theme. Is an icon for your app missing? In VYMIR scroll to “Icons”, tap “What is missing”, then “Share the list”, and write to the author
 - Drukivka keyboard in the theme style: Ukrainian, Russian, English, emoji, clipboard, cursor on the space bar
 - 14 neon wallpapers, plus black and grey ones with a frame in eight colors
+- 14 lock screen pictures in each theme
 
 ### How to install
 
@@ -61,7 +63,7 @@ Themes for Samsung Galaxy. Widgets, icons, wallpapers and a keyboard in one app.
    - Samsung may block installs from outside its stores. If so, open **Settings → Security and privacy → Auto Blocker**, turn it off, install VYMIR and **turn it back on right away**.
 2. **Pick a theme**
    - Open VYMIR and tap the **NOIR** or **MOONLIGHT** card.
-   - Accept the wallpaper of this theme or choose another. The frame at the bottom fits the dock, and if it does not, tap **Fit the frame**.
+   - Accept the wallpaper of this theme or choose another. The frame at the bottom fits the dock, and if it does not, tap **Fit the frame**. Pick the lock picture under **Lock screen**.
    - Set your city for weather, sun and air.
 3. **Add widgets and folders**
    - Touch and hold an empty spot on the home screen and open **Widgets → VYMIR**.
