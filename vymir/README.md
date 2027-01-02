@@ -42,6 +42,8 @@
 
 Готові шпалери MOONLIGHT без установлення: [Z Flip 7](https://github.com/kordex-den/android-themes/raw/main/vymir/wallpapers/MOONLIGHT_wallpapers_flip7.zip) · [S24–S26 Ultra](https://github.com/kordex-den/android-themes/raw/main/vymir/wallpapers/MOONLIGHT_wallpapers_s.zip) · [S22–S26, A34–A57](https://github.com/kordex-den/android-themes/raw/main/vymir/wallpapers/MOONLIGHT_wallpapers_s.zip) · [Z Flip 3–6](https://github.com/kordex-den/android-themes/raw/main/vymir/wallpapers/MOONLIGHT_wallpapers_flip6.zip) · [Z Fold](https://github.com/kordex-den/android-themes/raw/main/vymir/wallpapers/MOONLIGHT_wallpapers_fold-cover.zip) · [S22 / S23 Ultra](https://github.com/kordex-den/android-themes/raw/main/vymir/wallpapers/MOONLIGHT_wallpapers_ultra22.zip) · [S20, S21, A5x](https://github.com/kordex-den/android-themes/raw/main/vymir/wallpapers/MOONLIGHT_wallpapers_old20x9.zip)
 
+Готові екрани блокування, 14 картинок у кожному архіві: [NOIR](https://github.com/kordex-den/android-themes/raw/main/vymir/wallpapers/NOIR_lock_screen.zip) · [MOONLIGHT](https://github.com/kordex-den/android-themes/raw/main/vymir/wallpapers/MOONLIGHT_lock_screen.zip)
+
 ## English
 
 Themes for Samsung Galaxy. Widgets, icons, wallpapers and a keyboard in one app. The first two themes are black NOIR and neon MOONLIGHT. **For Samsung Galaxy only**, Android 12 or later.
@@ -83,5 +85,7 @@ Themes for Samsung Galaxy. Widgets, icons, wallpapers and a keyboard in one app.
 [Seven Theme Park steps in pictures](https://kordex-den.github.io/android-themes/vymir/#install)
 
 Ready MOONLIGHT wallpapers without installing: [Z Flip 7](https://github.com/kordex-den/android-themes/raw/main/vymir/wallpapers/MOONLIGHT_wallpapers_flip7.zip) · [S24–S26 Ultra](https://github.com/kordex-den/android-themes/raw/main/vymir/wallpapers/MOONLIGHT_wallpapers_s.zip) · [S22–S26, A34–A57](https://github.com/kordex-den/android-themes/raw/main/vymir/wallpapers/MOONLIGHT_wallpapers_s.zip) · [Z Flip 3–6](https://github.com/kordex-den/android-themes/raw/main/vymir/wallpapers/MOONLIGHT_wallpapers_flip6.zip) · [Z Fold](https://github.com/kordex-den/android-themes/raw/main/vymir/wallpapers/MOONLIGHT_wallpapers_fold-cover.zip) · [S22 / S23 Ultra](https://github.com/kordex-den/android-themes/raw/main/vymir/wallpapers/MOONLIGHT_wallpapers_ultra22.zip) · [S20, S21, A5x](https://github.com/kordex-den/android-themes/raw/main/vymir/wallpapers/MOONLIGHT_wallpapers_old20x9.zip)
+
+Ready lock screens, 14 pictures in each archive: [NOIR](https://github.com/kordex-den/android-themes/raw/main/vymir/wallpapers/NOIR_lock_screen.zip) · [MOONLIGHT](https://github.com/kordex-den/android-themes/raw/main/vymir/wallpapers/MOONLIGHT_lock_screen.zip)
 
 [Licenses](LICENSES.txt)
